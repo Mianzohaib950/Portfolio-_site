@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zohaib  Liaqat– Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing skills, projects, resume, and contact information." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+     
+    <nav class="container nav" aria-label="Primary">
+    
+    
+      <a href="#home" class="brand">
+       <img src="7.jpg" id="logo">
+        
+        <span>ZOHAIB LIAQAT</span>
+      </a>
+      <button class="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false">☰ Menu</button>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <aside id="mobile-drawer" class="drawer" aria-hidden="true">
+      <ul>
+   
+      </ul>
+    </aside>
+  </header>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero container" aria-label="Intro">
+      <div class="grid">
+        <div>
+          <span class="badge">👋 Hi, I'm <strong>Zohaib Liaqat</strong></span>
+           <img src="7.jpg" alt="Logo"class="logo">
+        
+          <h1 class="title">Front‑End Developer & UI Enthusiast</h1>
+          <p class="subtitle">I build fast, accessible websites with clean UI and delightful interactions. Scroll down to see my work or grab my resume.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+          <div class="tags" style="margin-top:14px">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-card">
+            <strong>Currently working on</strong>
+            <p class="muted" style="margin:6px 0 10px">Responsive portfolio template & UI components.</p>
+            <div>
+              <span class="chip">⚡ Fast</span>
+              <span class="chip">♿ Accessible</span>
+              <span class="chip">📱 Responsive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container" aria-labelledby="about-hd">
+      <div class="section-hd">
+        <h2 id="about-hd">About Me</h2>
+        <p class="muted">A quick intro and what I do.</p>
+      </div>
+      <div class="about">
+        <div class="card reveal">
+          <h3>Who am I?</h3>
+          <p>I’m a front‑end developer focused on crafting clean, responsive interfaces. I love building components, polishing UX details, and turning designs into production‑ready code.</p>
+        </div>
+        <div class="card reveal">
+          <h3>What I’m looking for</h3>
+          <p>Opportunities to contribute to modern web apps and learn from strong teams. I’m comfortable with HTML, CSS, JavaScript, and React, and I enjoy collaborating in agile environments.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="container" aria-labelledby="skills-hd">
+      <div class="section-hd">
+        <h2 id="skills-hd">Skills</h2>
+        <p class="muted">A snapshot of my toolkit.</p>
+      </div>
+      <div class="skills">
+        <div class="skill reveal"><span>HTML5 <img src="1532556.png"></span><div class="bar" aria-hidden="true"><i style="width:95%"></i></div></div>
+        <div class="skill reveal"><span>CSS3 / Tailwind <img src="css.png"></span><div class="bar" aria-hidden="true"><i style="width:90%"></i></div></div>
+        <div class="skill reveal"><span>JavaScript<img src="java.1png.png"></span><div class="bar" aria-hidden="true"><i style="width:85%"></i></div></div>
+        <div class="skill reveal"><span>React<img src="react-logo.png"></span><div class="bar" aria-hidden="true"><i style="width:80%"></i></div></div>
+        <div class="skill reveal"><span>Git / GitHub</span><div class="bar" aria-hidden="true"><i style="width:80%"></i></div></div>
+        <div class="skill reveal"><span>Figma</span><div class="bar" aria-hidden="true"><i style="width:75%"></i></div></div>
+        <div class="skill reveal"><span>Accessibility</span><div class="bar" aria-hidden="true"><i style="width:78%"></i></div></div>
+        <div class="skill reveal"><span>Responsive Design</span><div class="bar" aria-hidden="true"><i style="width:92%"></i></div></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container" aria-labelledby="projects-hd">
+      <div class="section-hd">
+        <div>
+          <h2 id="projects-hd">Projects</h2>
+          <p class="muted">Selected work. Filter by type.</p>
+        </div>
+        <div class="filters" role="tablist" aria-label="Project filters">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-filter="web" role="tab">Web</button>
+          <button class="chip" data-filter="ui" role="tab">UI</button>
+          <button class="chip" data-filter="tools" role="tab">Tools</button>
+        </div>
+      </div>
+
+      <div class="projects" id="project-grid">
+        <!-- Project Card 1 -->
+        <article class="card reveal" data-tags="web ui">
+          <div class="thumb" aria-hidden="true" >  
+        </div>
+          
+        
+          <div class="content">
+            <h3>Portfolio Template</h3>
+            <p class="muted">A responsive, animated portfolio boilerplate built with semantic HTML, modern CSS and small JS.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <p style="margin-top:10px"><a class="btn" href="#" onclick="alert('Demo link placeholder')">Live Demo</a></p>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="card reveal" data-tags="web tools">
+          <div class="thumb" aria-hidden="true"></div>
+          <div class="content">
+            <h3>Build A Calculator</h3>
+            <p class="muted">A Responsive and modern built a Calculator Design Layout.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+                <span class="tag">Responsive Queries</span>
+              
+
+            </div>
+            <p style="margin-top:10px"><a class="btn" href="#" onclick="alert('Repo link placeholder')">  GitHub</a></p>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="card reveal" data-tags="ui web">
+          <div class="thumb" aria-hidden="true"></div>
+          <div class="content">
+            <h3>Merceds Benz MB</h3>
+            <p class="muted">Clean, Responsive website layout Design </p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">Animations</span>
+                 <span class="tag">JavaScript</span>
+                    <span class="tag">CSS</span>
+            </div>
+            <p style="margin-top:10px"><a class="btn" href="#" onclick="alert('Case study placeholder')">GitHub</a></p>
+          </div>
+        </article>
+
+        <!-- Project Card 4 -->
+        <article class="card reveal" data-tags="tools">
+          <div class="thumb" aria-hidden="true"></div>
+          <div class="content">
+            <h3>Camping Tour Template</h3>
+            <p class="muted">A Modern Layout and Responsive Design.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Web App</span>
+              <span class="tag">HTML/CSS</span>
+            </div>
+            <p style="margin-top:10px"><a class="btn" href="#" onclick="alert('Demo link placeholder')">GitHub</a></p>
+          </div>
+        </article>
+
+        <!-- Project Card 5 -->
+        <article class="card reveal" data-tags="web">
+          <div class="thumb" aria-hidden="true"></div>
+          <div class="content">
+            <h3>Blog Theme</h3>
+            <p class="muted">Responsive Design Layout .</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+                   <span class="tag">JavaScript</span>
+            </div>
+            <p style="margin-top:10px"><a class="btn" href="#" onclick="alert('Demo link placeholder')">GitHub</a></p>
+          </div>
+        </article>
+
+        <!-- Project Card 6 -->
+    
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="container" aria-labelledby="resume-hd">
+      <div class="section-hd">
+        <h2 id="resume-hd">Resume</h2>
+        <p class="muted">Download a PDF and see my experience snapshot.</p>
+      </div>
+      <div class="resume">
+        <div class="card reveal">
+          <h3>Experience</h3>
+          <ul>
+            <li><strong>Front‑End Developer</strong> · Freelance · 2023 – Present<br><span class="muted">Built responsive websites and landing pages; improved Core Web Vitals.</span></li>
+            <li style="margin-top:10px"><strong>Intern</strong> · Web Studio · 2022 – 2023<br><span class="muted">Worked on components, bug fixes, and documentation.</span></li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>Education</h3>
+          <ul>
+            <li><strong>Bachelor’s (In progress)</strong> · Computer Science</li>
+            <li style="margin-top:10px"><strong>Certifications</strong> · Front‑End, JavaScript, React</li>
+          </ul>
+          <p style="margin-top:14px"><a class="btn" href="resume.pdf" download>⬇️ Download PDF</a> <span class="muted">(put your file as <code>resume.pdf</code> in the same folder)</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container" aria-labelledby="contact-hd">
+      <div class="section-hd">
+        <h2 id="contact-hd">Contact</h2>
+        <p class="muted">Have a project or opportunity? Let’s talk.</p>
+      </div>
+      <div class="card reveal">
+        <form id="contact-form">
+          <div class="row"><input id="name" name="name" placeholder="Your name" required aria-label="Name"></div>
+          <input id="email" name="email" type="email" placeholder="Email" required aria-label="Email">
+          <input id="subject" name="subject" placeholder="Subject" aria-label="Subject">
+          <div class="row"><textarea id="message" name="message" placeholder="Message" required aria-label="Message"></textarea></div>
+          <div class="row">
+            <button class="btn primary" type="submit">Send Message</button>
+            <span id="form-status" class="muted" role="status" aria-live="polite" style="margin-left:10px"></span>
+          </div>
+        </form>
+        <p class="muted" style="margin-top:10px">This form uses <code>mailto:</code> for quick demos. For production, connect a backend or a service like Formspree.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px">
+      <span>© <span id="year"></span> Zohaib. All rights reserved.</span>
+      <div style="display:flex; gap:10px">
+        <a class="btn" href="https://github.com/" target="_blank" rel="noreferrer noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+        <a class="btn" href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<script src="app.js"></script>
+  <script>
+    
+  </script>
+</body>
+</html>
